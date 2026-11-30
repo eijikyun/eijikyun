@@ -47,10 +47,10 @@ Proyecto formativo del Tecnólogo ADSO del SENA.
 
 ## Contacto
 
-<!-- Añade aquí tus enlaces cuando quieras mostrarlos, por ejemplo:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-640810?style=for-the-badge)](https://www.linkedin.com/in/TU-USUARIO)
-[![Portafolio](https://img.shields.io/badge/Portafolio-640810?style=for-the-badge&logo=googlechrome&logoColor=F1EBEB)](https://TU-SITIO)
--->
+[![Portafolio EijiKyun](https://img.shields.io/badge/Portafolio-640810?style=for-the-badge&logo=googlechrome&logoColor=F1EBEB)](https://eijikyun.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-640810?style=for-the-badge&logo=linkedin&logoColor=F1EBEB)](https://www.linkedin.com/in/eijikyun/)
+
+🌐 Web oficial: **[eijikyun.vercel.app](https://eijikyun.vercel.app/)**
 
 ¿Tienes un proyecto o una idea? Escríbeme abriendo un *issue* en cualquiera de mis repositorios o por mis redes.
 
