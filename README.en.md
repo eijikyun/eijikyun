@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Eijikyun: web development, brand design, and video editing" width="100%">
+  <img src="assets/banner-en.svg" alt="Eijikyun: web development, brand design, and video editing" width="100%">
 </p>
 
 <p align="center">
