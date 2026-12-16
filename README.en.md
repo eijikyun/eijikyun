@@ -24,7 +24,7 @@ My name is Emanuel. I work as an AI model trainer and study Software Analysis an
       <h3><a href="https://github.com/eijikyun/StreamTray">StreamTray</a></h3>
       <p>Real-time drag-and-drop overlay platform for streamers and moderators.</p>
       <p>
-        <a href="https://app.streamtray.workers.dev"><img src="https://img.shields.io/badge/Live_Demo-640810?style=flat-square&logo=cloudflare&logoColor=F1EBEB" alt=""></a>
+        <a href="https://app.streamtray.workers.dev"><img src="https://img.shields.io/badge/Open_App-640810?style=flat-square&logo=cloudflare&logoColor=F1EBEB" alt=""></a>
         <a href="https://github.com/eijikyun/StreamTray"><img src="https://img.shields.io/badge/Code-270708?style=flat-square&logo=github&logoColor=D5BFB2" alt=""></a>
       </p>
       <p><code>TypeScript</code> <code>Cloudflare Workers</code> <code>Durable Objects</code></p>

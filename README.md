@@ -24,7 +24,7 @@ Me llamo Emanuel, soy entrenador de modelos de IA y estudio el Tecn√≥logo en An√
       <h3><a href="https://github.com/eijikyun/StreamTray">StreamTray</a></h3>
       <p>Plataforma de overlays en tiempo real con arrastrar y soltar para streamers y moderadores.</p>
       <p>
-        <a href="https://app.streamtray.workers.dev"><img src="https://img.shields.io/badge/Demo_en_vivo-640810?style=flat-square&logo=cloudflare&logoColor=F1EBEB" alt=""></a>
+        <a href="https://app.streamtray.workers.dev"><img src="https://img.shields.io/badge/Abrir_app-640810?style=flat-square&logo=cloudflare&logoColor=F1EBEB" alt=""></a>
         <a href="https://github.com/eijikyun/StreamTray"><img src="https://img.shields.io/badge/C%C3%B3digo-270708?style=flat-square&logo=github&logoColor=D5BFB2" alt=""></a>
       </p>
       <p><code>TypeScript</code> <code>Cloudflare Workers</code> <code>Durable Objects</code></p>
